@@ -1,0 +1,457 @@
+
+/* ========================================
+   BOUTIQUE BELAY
+   Luxury Beauty & Spa Website
+======================================== */
+
+
+/* COLORS */
+
+:root {
+    --turquoise: #168661;
+    --dark-turquoise: #285b54;
+    --gold: #c5a15a;
+    --light-gold: #dfc994;
+    --cream: #fffdf7;
+    --text: #3f4b48;
+    --soft-pink: #f8efea;
+}
+
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    color: var(--text);
+    line-height: 1.7;
+
+    /* Damask vector background */
+
+    background-color: #174c43;
+
+    background-image:
+        linear-gradient(
+            rgba(13, 69, 58, 0.87),
+            rgba(34, 91, 78, 0.84)
+        ),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%23d9bd83' stroke-width='1.4' opacity='.72'%3E%3Cpath d='M90 0 C65 20 65 43 90 60 C115 43 115 20 90 0Z M90 180 C65 160 65 137 90 120 C115 137 115 160 90 180Z M0 90 C20 65 43 65 60 90 C43 115 20 115 0 90Z M180 90 C160 65 137 65 120 90 C137 115 160 115 180 90Z'/%3E%3Cpath d='M90 60 C65 65 65 115 90 120 C115 115 115 65 90 60Z'/%3E%3Cpath d='M90 60 C90 42 72 32 64 45 C58 56 74 67 90 60Z M90 60 C90 42 108 32 116 45 C122 56 106 67 90 60Z'/%3E%3Cpath d='M90 120 C90 138 72 148 64 135 C58 124 74 113 90 120Z M90 120 C90 138 108 148 116 135 C122 124 106 113 90 120Z'/%3E%3Cpath d='M60 90 C42 90 32 72 45 64 C56 58 67 74 60 90Z M60 90 C42 90 32 108 45 116 C56 122 67 106 60 90Z'/%3E%3Cpath d='M120 90 C138 90 148 72 135 64 C124 58 113 74 120 90Z M120 90 C138 90 148 108 135 116 C124 122 113 106 120 90Z'/%3E%3Ccircle cx='90' cy='90' r='8'/%3E%3Cpath d='M0 0 Q25 0 25 25 Q0 25 0 0 M180 0 Q155 0 155 25 Q180 25 180 0 M0 180 Q25 180 25 155 Q0 155 0 180 M180 180 Q155 180 155 155 Q180 155 180 180'/%3E%3C/g%3E%3C/svg%3E");
+
+    background-repeat: repeat;
+    background-attachment: fixed;
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+    background-color: rgba(255, 253, 247, 0.97);
+    padding: 16px 0;
+    border-bottom: 2px solid var(--gold);
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-brand {
+    color: var(--dark-turquoise) !important;
+    font-family: "Cinzel", serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.nav-link {
+    color: var(--text) !important;
+    margin-left: 18px;
+    font-size: 0.9rem;
+    transition: color 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--gold) !important;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero-content {
+    max-width: 800px;
+    width: 100%;
+    padding: 65px 40px;
+
+    background-color: rgba(255, 253, 247, 0.95);
+
+    border: 1px solid var(--gold);
+    outline: 1px solid rgba(255, 253, 247, 0.65);
+    outline-offset: 8px;
+
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.15);
+}
+
+.welcome,
+.section-label {
+    color: var(--gold);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    color: var(--dark-turquoise);
+    font-family: "Cinzel", serif;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    margin: 20px 0;
+    letter-spacing: 2px;
+}
+
+.hero-description {
+    max-width: 550px;
+    margin: 0 auto 25px;
+    font-size: 1.05rem;
+}
+
+.hero-tagline {
+    color: var(--dark-turquoise);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.25rem;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+
+/* DECORATIVE GOLD DIVIDER */
+
+.gold-divider {
+    color: var(--gold);
+    font-size: 1.5rem;
+    letter-spacing: 8px;
+    margin: 15px 0;
+}
+
+
+/* BUTTONS */
+
+.gold-button {
+    background-color: var(--gold);
+    color: white;
+    border: 1px solid var(--gold);
+    border-radius: 2px;
+    padding: 13px 28px;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.gold-button:hover {
+    background-color: var(--dark-turquoise);
+    color: white;
+    border-color: var(--dark-turquoise);
+    transform: translateY(-3px);
+}
+
+
+/* SHARED SECTION SPACING */
+
+.section-padding {
+    padding: 90px 0;
+}
+
+h2 {
+    color: var(--dark-turquoise);
+    font-family: "Cinzel", serif;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    margin-bottom: 20px;
+}
+
+
+/* ========================================
+   BEAUTY GALLERY
+======================================== */
+
+.gallery-section {
+    background-color: rgba(255, 253, 247, 0.96);
+}
+
+.gallery-intro {
+    color: var(--text);
+    margin-bottom: 15px;
+}
+
+.gallery-card {
+    position: relative;
+    height: 440px;
+    overflow: hidden;
+
+    border: 1px solid var(--gold);
+
+    background-color: #e8e0d2;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.10);
+
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18);
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+
+    transition: transform 0.6s ease;
+}
+
+.gallery-card:hover img {
+    transform: scale(1.06);
+}
+
+.gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+
+    padding: 25px 20px;
+
+    color: white;
+
+    background: linear-gradient(
+        transparent,
+        rgba(15, 42, 36, 0.92)
+    );
+}
+
+.gallery-caption p {
+    color: var(--light-gold);
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    margin-bottom: 5px;
+}
+
+.gallery-caption h3 {
+    font-family: "Cinzel", serif;
+    font-size: 1.35rem;
+    margin-bottom: 5px;
+}
+
+.gallery-caption span {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.15rem;
+    font-style: italic;
+}
+
+
+/* ========================================
+   ABOUT SECTION
+======================================== */
+
+.about-box {
+    max-width: 850px;
+    margin: auto;
+    padding: 55px 45px;
+    text-align: center;
+
+    background-color: rgba(255, 253, 247, 0.96);
+
+    border: 1px solid var(--gold);
+    outline: 1px solid rgba(255, 253, 247, 0.6);
+    outline-offset: 7px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.10);
+}
+
+.about-box p {
+    margin-bottom: 18px;
+}
+
+.signature {
+    color: var(--gold);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.6rem;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+
+/* ========================================
+   SERVICES SECTION
+======================================== */
+
+.services-section {
+    background-color: rgba(231, 245, 240, 0.97);
+}
+
+.service-card {
+    height: 100%;
+    padding: 35px 22px;
+    text-align: center;
+
+    background-color: var(--cream);
+
+    border: 1px solid var(--light-gold);
+
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 12px 28px rgba(53, 109, 105, 0.15);
+}
+
+.service-icon {
+    color: var(--gold);
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+}
+
+.service-card h3 {
+    color: var(--dark-turquoise);
+    font-family: "Cinzel", serif;
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    margin-bottom: 12px;
+}
+
+.service-card .price {
+    color: var(--gold);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+
+/* ========================================
+   CONTACT SECTION
+======================================== */
+
+.contact-box {
+    max-width: 750px;
+    margin: auto;
+    padding: 50px 35px;
+
+    background-color: rgba(255, 253, 247, 0.96);
+
+    border: 1px solid var(--gold);
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.12);
+}
+
+.contact-box > p:not(.section-label):not(.host-name) {
+    max-width: 550px;
+    margin: 0 auto 25px;
+}
+
+.host-name {
+    color: var(--gold);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.3rem;
+    font-style: italic;
+    margin-top: 25px;
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+    padding: 25px 15px;
+    text-align: center;
+
+    background-color: var(--dark-turquoise);
+
+    color: white;
+
+    border-top: 2px solid var(--gold);
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 768px) {
+
+    body {
+        background-attachment: scroll;
+    }
+
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .hero {
+        min-height: 70vh;
+        padding: 45px 20px;
+    }
+
+    .hero-content {
+        padding: 40px 22px;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    .gallery-card {
+        height: 400px;
+    }
+
+    .about-box {
+        padding: 35px 22px;
+    }
+
+    .contact-box {
+        padding: 35px 22px;
+    }
+
+}
+
